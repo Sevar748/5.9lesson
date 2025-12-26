@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./stily.css">
+    <title>todos</title>
+</head>
+<body>
+    <form class="todo-form w-[400px] mx-auto mt-5 flex items-center gap-[18px]">
+        <input name="todo" class="bg-slate-100 h-[40px] p-1 rounded-md border-[2px] w-[80%]" type="text" placeholder="mesage">
+        <button class="submitBtn rounded-md border-[2px] p-1">Submit</button>
+    </form>
+    <ul class="todo-list p-2 w-[400px] mx-auto flex flex-col gap-[10px] mt-2">
+    </ul>
+
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <script src="./main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+</html>

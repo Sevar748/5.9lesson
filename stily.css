@@ -1,0 +1,91 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #6a85ff,
+    #9b6dff,
+    #6fd6ff
+  );
+  background-size: 300% 300%;
+  animation: bgMove 15s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.todo-form {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 18px;
+  padding: 16px;
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.15),
+    inset 0 0 0 1px rgba(255,255,255,0.3);
+}
+
+.todo-form input {
+  background: rgba(255,255,255,0.7);
+  border: none;
+  outline: none;
+}
+
+.submitBtn {
+  background: linear-gradient(135deg, #7f7cff, #b18cff);
+  color: white;
+  border: none;
+
+  box-shadow: 0 0 12px rgba(127,124,255,0.7);
+  transition: all 0.2s ease;
+}
+
+.submitBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(127,124,255,1);
+}
+
+.todo-list {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 18px;
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.15),
+    inset 0 0 0 1px rgba(255,255,255,0.25);
+}
+
+.todo-list li {
+  background: rgba(255,255,255,0.4);
+  border: none;
+  border-radius: 14px;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.todo-list strong {
+  color: #2d2d2d;
+}
+
+.todo-list button {
+  background: rgba(255,255,255,0.6);
+  border: none;
+  border-radius: 8px;
+  margin-left: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.todo-list button:hover {
+  background: rgba(255,255,255,0.9);
+  transform: scale(1.1);
+}
